@@ -9,7 +9,13 @@ With Next.js, developers can write their web applications in React and enjoy the
 
 Next.js also has a vibrant ecosystem of plugins and extensions that extend its capabilities and make it even more powerful. It is a popular choice for building e-commerce sites, blogs, and other types of web applications.
 ## Prisma
+Prisma is an open-source database toolkit that simplifies database access for application developers. It provides a type-safe and easy-to-use API for accessing databases, eliminating the need for boilerplate code and reducing the likelihood of errors.
 
+Prisma supports multiple databases, including PostgreSQL, MySQL, and SQLite, and can be used with popular programming languages such as TypeScript, JavaScript, and Rust. It also provides a GraphQL API that enables developers to easily expose their database schema as a GraphQL API.
+
+With Prisma, developers can focus on building their application logic without worrying about the complexities of database access. Prisma also provides features such as migrations and data seeding to simplify database management.
+
+Overall, Prisma is a powerful tool for developers looking to build scalable and efficient applications with modern databases.
 ## PostgresQL
 # Profiles
 
